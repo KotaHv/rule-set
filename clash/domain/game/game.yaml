@@ -1,5 +1,5 @@
-# Total: 845 rules
-# Last Updated: 2026-11-27T21:30:50.344760+00:00
+# Total: 846 rules
+# Last Updated: 2026-11-29T07:47:17.228846+00:00
 'payload':
 - 'cloudsync-prod.s3.amazonaws.com'
 - 'r5-pc.s3.amazonaws.com'
@@ -496,6 +496,7 @@
 - '+.skinswap.com'
 - '+.skylanders.com'
 - '+.sledgehammergames.com'
+- '+.snkesports.com'
 - '+.solidstate.com'
 - '+.sonyentertainmentnetwork.com'
 - '+.speedhunters.com'
