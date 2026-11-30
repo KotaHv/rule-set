@@ -1,5 +1,5 @@
-# Total: 62 rules
-# Last Updated: 2026-11-27T21:30:50.279222+00:00
+# Total: 63 rules
+# Last Updated: 2026-11-30T08:47:32.367161+00:00
 'payload':
 - 'api.jetbrains.ai'
 - 'openrouter.ai'
@@ -33,6 +33,7 @@
 - '+.jasper.ai'
 - '+.meta.ai'
 - '+.openart.ai'
+- '+.opencode.ai'
 - '+.perplexity.ai'
 - '+.x.ai'
 - '+.clipdrop.co'
