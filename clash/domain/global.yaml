@@ -1,5 +1,5 @@
-# Total: 1488 rules
-# Last Updated: 2026-11-02T05:04:36.734833+00:00
+# Total: 1489 rules
+# Last Updated: 2026-12-01T02:48:46.986625+00:00
 'payload':
 - 'store.ui.com.cn'
 - 'ccmdl.adobe.com'
@@ -673,6 +673,7 @@
 - '+.privateinternetaccess.com'
 - '+.probit.com'
 - '+.producthunt.com'
+- '+.propertyguru.com'
 - '+.protonmail.com'
 - '+.protonstatus.com'
 - '+.protonvpn.com'
