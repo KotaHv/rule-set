@@ -1,5 +1,5 @@
-# Total: 1940 rules
-# Last Updated: 2026-12-01T02:47:56.797824+00:00
+# Total: 1942 rules
+# Last Updated: 2026-12-02T03:13:55.998161+00:00
 no_resolve: true
 domain_set:
 - mirror.bg.host.ag
@@ -727,6 +727,7 @@ domain_set:
 - ubuntu-archive.interhost.co.il
 - apache.spd.co.il
 - mirror.isoc.org.il
+- download.cue.im
 - download.manus.im
 - npm.im
 - mirror.ietlucknow.ac.in
@@ -1294,6 +1295,7 @@ domain_set:
 - kambing.uu.sg
 - mirror.xtom.sg
 - mirrors.xtom.sg
+- releases.astral.sh
 - formulae.brew.sh
 - repo.carbon.sh
 - kali.darklab.sh

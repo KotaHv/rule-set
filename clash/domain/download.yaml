@@ -1,5 +1,5 @@
-# Total: 1930 rules
-# Last Updated: 2026-12-01T02:47:56.797824+00:00
+# Total: 1932 rules
+# Last Updated: 2026-12-02T03:13:55.998161+00:00
 'payload':
 - 'mirror.bg.host.ag'
 - 'mirror.host.ag'
@@ -726,6 +726,7 @@
 - 'ubuntu-archive.interhost.co.il'
 - 'apache.spd.co.il'
 - 'mirror.isoc.org.il'
+- 'download.cue.im'
 - 'download.manus.im'
 - 'npm.im'
 - 'mirror.ietlucknow.ac.in'
@@ -1293,6 +1294,7 @@
 - 'kambing.uu.sg'
 - 'mirror.xtom.sg'
 - 'mirrors.xtom.sg'
+- 'releases.astral.sh'
 - 'formulae.brew.sh'
 - 'repo.carbon.sh'
 - 'kali.darklab.sh'
