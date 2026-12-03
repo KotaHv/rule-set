@@ -1,5 +1,5 @@
-# Total: 1489 rules
-# Last Updated: 2026-12-01T02:48:46.986625+00:00
+# Total: 1490 rules
+# Last Updated: 2026-12-03T07:58:40.514605+00:00
 'payload':
 - 'store.ui.com.cn'
 - 'ccmdl.adobe.com'
@@ -728,6 +728,7 @@
 - '+.shutterstock.com'
 - '+.siege-amazon.com'
 - '+.simility.com'
+- '+.singaporeair.com'
 - '+.sketch.com'
 - '+.slack.com'
 - '+.slackhq.com'
