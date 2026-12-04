@@ -1,11 +1,12 @@
-# Total: 1128 rules
-# Last Updated: 2026-12-02T03:14:28.896730+00:00
+# Total: 1130 rules
+# Last Updated: 2026-12-04T08:06:43.098170+00:00
 'payload':
 - 'captive.apple.com'
 - 'instant.arubanetworks.com'
 - 'setmeup.arubanetworks.com'
 - 'repeater.asus.com'
 - 'router.asus.com'
+- 'challenges.cloudflare-cn.com'
 - 'hotspot.cslwifi.com'
 - 'i.dell.com'
 - 'ubisoftconnect.eo-edgefunctions7.com'
@@ -717,6 +718,7 @@
 - '+.seasunwbl.com'
 - '+.segmentfault.com'
 - '+.sevencdn.com'
+- '+.shangri-la.com'
 - '+.shengqugames.com'
 - '+.shifen.com'
 - '+.shyhhema.com'

@@ -1,5 +1,5 @@
-# Total: 1141 rules
-# Last Updated: 2026-12-02T03:14:28.896730+00:00
+# Total: 1143 rules
+# Last Updated: 2026-12-04T08:06:43.098170+00:00
 no_resolve: true
 domain_set:
 - captive.apple.com
@@ -7,6 +7,7 @@ domain_set:
 - setmeup.arubanetworks.com
 - repeater.asus.com
 - router.asus.com
+- challenges.cloudflare-cn.com
 - hotspot.cslwifi.com
 - i.dell.com
 - ubisoftconnect.eo-edgefunctions7.com
@@ -719,6 +720,7 @@ domain_suffix_set:
 - seasunwbl.com
 - segmentfault.com
 - sevencdn.com
+- shangri-la.com
 - shengqugames.com
 - shifen.com
 - shyhhema.com
