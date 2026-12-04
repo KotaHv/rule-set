@@ -1,5 +1,5 @@
-# Total: 42 rules
-# Last Updated: 2026-12-01T02:47:23.894647+00:00
+# Total: 48 rules
+# Last Updated: 2026-12-04T21:03:41.995938+00:00
 no_resolve: true
 domain_set:
 - livewebbs2pcdn.msstatic.com
@@ -11,8 +11,10 @@ domain_suffix_set:
 - cdnnodedns.cn
 - p2perrorlog.douyucdn.cn
 - p2plog.douyucdn.cn
+- p2pvod-ws.douyucdn.cn
 - gjfzpt.cn
 - mountaintoys.cn
+- mcdn.bilivideo.com
 - p2p.huya.com
 - ietheivaicai.com
 - kuiniuca.com
@@ -22,14 +24,18 @@ domain_suffix_set:
 - pkoplink.com
 - p2pupdate.gamedl.qq.com
 - p2pupgrade.gamedl.qq.com
+- tp2p.kg.qq.com
 - p2p.qq.com
 - p2ptun.qq.com
+- stun.qqlive.qq.com
 - saxysec.com
+- p2p.tracker.tv.sohu.com
 - szbdyd.com
 - tianwenca.com
 - uhabo.com
 - xycdn.com
 - yfcloud.com
+- yirujs.com
 - pcdn.yximgs.com
 - bsccdn.net
 - yfcdn.net

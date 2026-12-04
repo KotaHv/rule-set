@@ -1,5 +1,5 @@
-# Total: 6274 rules
-# Last Updated: 2026-12-03T07:58:40.611878+00:00
+# Total: 6275 rules
+# Last Updated: 2026-12-04T21:05:48.713810+00:00
 'payload':
 - 'mirror.bg.host.ag'
 - 'mirror.host.ag'
@@ -1639,6 +1639,7 @@
 - 'assets.temporary-phone-number.com'
 - 'cdnstatic.tencentcs.com'
 - 'mirror.pit.teraswitch.com'
+- 'digitalassets.tesla.com'
 - 'static.test-beta.com'
 - 'ci.testling.com'
 - 'assets.the-independent.com'
