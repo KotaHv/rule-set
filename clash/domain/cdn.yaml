@@ -1,5 +1,5 @@
-# Total: 4650 rules
-# Last Updated: 2026-12-05T08:10:17.438202+00:00
+# Total: 4653 rules
+# Last Updated: 2026-12-05T20:45:45.549823+00:00
 'payload':
 - 'rules.ac'
 - 'static.jup.ag'
@@ -776,6 +776,8 @@
 - 'aff.equalweb.com'
 - 'cdn.equalweb.com'
 - 'cdn.equinix.com'
+- 'avatar.erome.com'
+- 's53.erome.com'
 - 'web-assets.esetstatic.com'
 - 'img.etimg.com'
 - 'assets.euractiv.com'
@@ -847,6 +849,7 @@
 - 'pbs.floatplane.com'
 - 'assets.flodesk.com'
 - 'usercontent.flodesk.com'
+- 'resource.flomoapp.com'
 - 'cdn.fluidplayer.com'
 - 'api.fontshare.com'
 - 'cdn.fontshare.com'
