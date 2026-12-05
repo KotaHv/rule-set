@@ -1,5 +1,5 @@
-# Total: 3516 rules
-# Last Updated: 2026-12-03T07:58:07.022459+00:00
+# Total: 3523 rules
+# Last Updated: 2026-12-05T08:10:17.214349+00:00
 no_resolve: true
 domain_set:
 - speedtest-ams.baremetal.ae
@@ -2946,6 +2946,7 @@ domain_set:
 - spdtst.iad.xenyth.net
 - spdtst.xenyth.net
 - speedtest.lax01.xfernet.net
+- speedtest.dallas.xiber.net
 - speedtest.phoenix.xiber.net
 - speed.xiber.net
 - fra-de-008.xvperf.net
@@ -3200,6 +3201,7 @@ domain_set:
 - stestacb.netspeed.com.tr
 - speedtest.netwifi.com.tr
 - speedtest-ist-34-node.netzone.com.tr
+- speedtest.novatelekom.com.tr
 - st1.osawi.com.tr
 - speedtest2.plusnet.com.tr
 - ookla.premierdc.com.tr
@@ -3380,6 +3382,11 @@ domain_set:
 - speedtest02a.web.zen.net.uk
 - speedtest.octaplus.uk
 - dc1-speed1.alpha-tech.us
+- ixr01.ams.guwin.us
+- dus-rtr1.guwin.us
+- iad-rtr1.guwin.us
+- lon-rtr1.guwin.us
+- waw-rtr1.guwin.us
 - speedtest2.prtc.us
 - speedtest-wc.truestreamfiber.us
 - speedtest.unlimitednet.us
