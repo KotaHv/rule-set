@@ -1,5 +1,5 @@
-# Total: 3523 rules
-# Last Updated: 2026-12-05T08:10:17.214349+00:00
+# Total: 3526 rules
+# Last Updated: 2026-12-06T07:55:59.315070+00:00
 no_resolve: true
 domain_set:
 - speedtest-ams.baremetal.ae
@@ -627,6 +627,7 @@ domain_set:
 - speedtest-nl1.expresshost.cloud
 - speedtest-pl1.expresshost.cloud
 - ams.speedtest.flavius.cloud
+- nyc.speedtest.flavius.cloud
 - speedtest.fra01.fusionflare.cloud
 - speedtest.herza.cloud
 - srv1297868.hstgr.cloud
@@ -1284,6 +1285,7 @@ domain_set:
 - postapps.com
 - awaelisp.premiumtechiot.com
 - speedtest.pronetsuaconexao.com
+- cellular-st.pttnz.com
 - purtel39.purtel.com
 - purtel70.purtel.com
 - speedtestde.pvdatanet.com
@@ -3182,6 +3184,7 @@ domain_set:
 - konyaspeed.fizynet.com.tr
 - speedbodrum.fizynet.com.tr
 - speedkonya.fizynet.com.tr
+- gigagpon.giganet.com.tr
 - speed.giganet.com.tr
 - zdt-iptv.highspeed.com.tr
 - hiztesti.hiperbox.com.tr
