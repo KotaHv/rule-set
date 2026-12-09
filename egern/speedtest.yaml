@@ -1,5 +1,5 @@
-# Total: 3529 rules
-# Last Updated: 2026-12-08T18:53:58.560062+00:00
+# Total: 3547 rules
+# Last Updated: 2026-12-09T11:47:23.508497+00:00
 no_resolve: true
 domain_set:
 - speedtest-ams.baremetal.ae
@@ -588,6 +588,22 @@ domain_set:
 - speedtest.switch.ca
 - speedtest.techminds.ca
 - st02.speedtest.techminds.ca
+- st03.speedtest.techminds.ca
+- st05.speedtest.techminds.ca
+- st07.speedtest.techminds.ca
+- st09.speedtest.techminds.ca
+- st12.speedtest.techminds.ca
+- st13.speedtest.techminds.ca
+- st14.speedtest.techminds.ca
+- st15.speedtest.techminds.ca
+- st17.speedtest.techminds.ca
+- st22.speedtest.techminds.ca
+- st24.speedtest.techminds.ca
+- st32.speedtest.techminds.ca
+- st33.speedtest.techminds.ca
+- st35.speedtest.techminds.ca
+- st36.speedtest.techminds.ca
+- st37.speedtest.techminds.ca
 - t4y-tor-sts1.ser.tek4you.ca
 - t4y-toronto-ca-osts1.ser.tek4you.ca
 - speedtest.mtl.telkel.ca
@@ -709,6 +725,7 @@ domain_set:
 - trtspeedtest.altimatel.com
 - vanspeedtest.altimatel.com
 - nl.altushost.com
+- speed.ambalanet.com
 - speedtest0401.anexia-it.com
 - sp1.angelbroadband.com
 - speedtestbti.angelbroadband.com
@@ -2977,6 +2994,7 @@ domain_set:
 - de-fra2-lg1.level66.network
 - speedtest.mti.network
 - speedtest.zl.osso.network
+- speedtest.ash.rolltide.network
 - speedtest.de.senko.network
 - ookla-speedtest.starverse.network
 - de-lg.h2.nexus
