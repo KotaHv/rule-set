@@ -1,5 +1,5 @@
-# Total: 656 rules
-# Last Updated: 2026-11-24T10:11:12.500465+00:00
+# Total: 660 rules
+# Last Updated: 2026-12-12T09:50:10.804101+00:00
 DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
 DOMAIN,docker-pinata-support.s3.amazonaws.com
 DOMAIN,github-cloud.s3.amazonaws.com
@@ -157,6 +157,7 @@ DOMAIN-SUFFIX,framercanvas.com
 DOMAIN-SUFFIX,framerstatic.com
 DOMAIN-SUFFIX,framerusercontent.com
 DOMAIN-SUFFIX,freebuff.com
+DOMAIN-SUFFIX,fsdn.com
 DOMAIN-SUFFIX,gamesstack.com
 DOMAIN-SUFFIX,gemfury.com
 DOMAIN-SUFFIX,getbootstrap.com
@@ -243,6 +244,7 @@ DOMAIN-SUFFIX,rocksdb.com
 DOMAIN-SUFFIX,safetycli.com
 DOMAIN-SUFFIX,sentry-cdn.com
 DOMAIN-SUFFIX,serverfault.com
+DOMAIN-SUFFIX,sourceforge.com
 DOMAIN-SUFFIX,sourcegraph.com
 DOMAIN-SUFFIX,sqlserveronlinux.com
 DOMAIN-SUFFIX,stackapps.com
@@ -440,7 +442,9 @@ DOMAIN-SUFFIX,remirepo.net
 DOMAIN-SUFFIX,researchkit.net
 DOMAIN-SUFFIX,rocksdb.net
 DOMAIN-SUFFIX,sankie.net
+DOMAIN-SUFFIX,sf.net
 DOMAIN-SUFFIX,shellcheck.net
+DOMAIN-SUFFIX,sourceforge.net
 DOMAIN-SUFFIX,sstatic.net
 DOMAIN-SUFFIX,stackoverflow.net
 DOMAIN-SUFFIX,stacksnippets.net

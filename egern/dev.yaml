@@ -1,5 +1,5 @@
-# Total: 656 rules
-# Last Updated: 2026-11-24T10:11:12.500465+00:00
+# Total: 660 rules
+# Last Updated: 2026-12-12T09:50:10.804101+00:00
 no_resolve: true
 domain_set:
 - gitlab-assets.oss-cn-hongkong.aliyuncs.com
@@ -160,6 +160,7 @@ domain_suffix_set:
 - framerstatic.com
 - framerusercontent.com
 - freebuff.com
+- fsdn.com
 - gamesstack.com
 - gemfury.com
 - getbootstrap.com
@@ -246,6 +247,7 @@ domain_suffix_set:
 - safetycli.com
 - sentry-cdn.com
 - serverfault.com
+- sourceforge.com
 - sourcegraph.com
 - sqlserveronlinux.com
 - stackapps.com
@@ -443,7 +445,9 @@ domain_suffix_set:
 - researchkit.net
 - rocksdb.net
 - sankie.net
+- sf.net
 - shellcheck.net
+- sourceforge.net
 - sstatic.net
 - stackoverflow.net
 - stacksnippets.net
