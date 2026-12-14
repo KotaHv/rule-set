@@ -1,5 +1,5 @@
-# Total: 259 rules
-# Last Updated: 2026-12-01T02:47:58.307351+00:00
+# Total: 262 rules
+# Last Updated: 2026-12-14T14:38:54.194849+00:00
 'payload':
 - '44wilhpljf.execute-api.ap-southeast-1.amazonaws.com'
 - 'hls.itunes.apple.com'
@@ -197,6 +197,9 @@
 - '+.ameblo.jp'
 - '+.dmm.co.jp'
 - '+.dokusho-ojikan.jp'
+- '+.happyon.jp'
+- '+.hjholdings.jp'
+- '+.hulu.jp'
 - '+.location-plus.nhk.jp'
 - '+.nicovideo.jp'
 - '+.spotifynewsroom.jp'

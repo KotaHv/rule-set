@@ -1,5 +1,5 @@
-# Total: 43 rules
-# Last Updated: 2026-12-01T02:47:58.190487+00:00
+# Total: 40 rules
+# Last Updated: 2026-12-14T14:38:54.180926+00:00
 'payload':
 - 'edge.api.brightcove.com'
 - 'prod-api.crackle.com'
@@ -37,9 +37,6 @@
 - '+.uplynk.com'
 - '+.discoveryplus.in'
 - '+.production-public.tubi.io'
-- '+.happyon.jp'
-- '+.hjholdings.jp'
-- '+.hulu.jp'
 - '+.hulu.tv'
 - '+.pluto.tv'
 - '+.discoveryplus.co.uk'
