@@ -1,6 +1,7 @@
-# Total: 30 rules
-# Last Updated: 2026-12-01T02:47:24.000266+00:00
+# Total: 31 rules
+# Last Updated: 2026-12-16T21:17:31.972690+00:00
 'payload':
+- 'aepxlg.adobe.com'
 - 'dataflow.biliapi.com'
 - 'data.bilibili.com'
 - 'stat.youpin.mi.com'
