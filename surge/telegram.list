@@ -1,6 +1,5 @@
-# Total: 34 rules
-# Last Updated: 2026-12-01T02:47:56.588582+00:00
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
+# Total: 32 rules
+# Last Updated: 2026-12-17T22:20:42.510023+00:00
 DOMAIN-SUFFIX,tdesktop.com
 DOMAIN-SUFFIX,tg.dev
 DOMAIN-SUFFIX,telegram.dog
@@ -25,8 +24,7 @@ IP-CIDR,149.154.160.0/20,no-resolve
 IP-CIDR,185.76.151.0/24,no-resolve
 IP-CIDR,194.221.250.50/32,no-resolve
 IP-CIDR6,2001:67c:4e8::/48,no-resolve
-IP-CIDR6,2001:b28:f23c::/48,no-resolve
-IP-CIDR6,2001:b28:f23d::/48,no-resolve
+IP-CIDR6,2001:b28:f23c::/47,no-resolve
 IP-CIDR6,2001:b28:f23f::/48,no-resolve
 IP-CIDR6,2a0a:f280::/32,no-resolve
 IP-ASN,44907,no-resolve

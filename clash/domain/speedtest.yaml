@@ -1,5 +1,5 @@
-# Total: 3564 rules
-# Last Updated: 2026-12-16T08:45:26.302196+00:00
+# Total: 3567 rules
+# Last Updated: 2026-12-17T22:20:42.548624+00:00
 'payload':
 - 'speedtest-ams.baremetal.ae'
 - 'speedtest.lsan.ca.ogital.ai'
@@ -184,6 +184,7 @@
 - 'seveninternet.brsserver.com.br'
 - 'speednet.brsserver.com.br'
 - 'speednet-atn.brsserver.com.br'
+- 'speednetbc.brsserver.com.br'
 - 'topnet.brsserver.com.br'
 - 'uplinkfibra.brsserver.com.br'
 - 'uptelecom.brsserver.com.br'
@@ -1448,11 +1449,13 @@
 - 'speedtest.sahinotomotiv.com'
 - 'speedtest.samparkinfo.com'
 - 'mum-speedtest.sanghviinfo.com'
+- 'ookla.scaleblade.com'
 - 'speedtest-sd-da1.scalematrix.com'
 - 'st1.scaleway.com'
 - 'speedtest-iad.sectrify.com'
 - 'speedtest-sjc.sectrify.com'
 - 'speedtest.securenetfiber.com'
+- 'speedtest.securing365.com'
 - 'speedtest1.seiontec.com'
 - 'speedtest.sercomm.com'
 - 'ookla-anc.seroficom.com'
