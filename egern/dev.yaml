@@ -1,5 +1,5 @@
-# Total: 660 rules
-# Last Updated: 2026-12-12T09:50:10.804101+00:00
+# Total: 693 rules
+# Last Updated: 2026-12-19T05:31:39.846413+00:00
 no_resolve: true
 domain_set:
 - gitlab-assets.oss-cn-hongkong.aliyuncs.com
@@ -78,12 +78,15 @@ domain_suffix_set:
 - jetbrains.ai
 - openvino.ai
 - android
+- v0.app
+- vercel.app
 - vscodeedu.app
 - ecr.aws
 - fury.blog
 - github.blog
 - stackmod.blog
 - stackoverflow.blog
+- vercel.blog
 - buck.build
 - github.career
 - fasttext.cc
@@ -95,6 +98,7 @@ domain_suffix_set:
 - fury.co
 - stackoverflow.co
 - visualstudio.co
+- zeit.co
 - accountkit.com
 - acpica.com
 - adventofcode.com
@@ -247,6 +251,7 @@ domain_suffix_set:
 - safetycli.com
 - sentry-cdn.com
 - serverfault.com
+- shadcn.com
 - sourceforge.com
 - sourcegraph.com
 - sqlserveronlinux.com
@@ -281,8 +286,14 @@ domain_suffix_set:
 - unity3d.com
 - unpkg.com
 - uwpcommunitytoolkit.com
+- v0.com
 - vagrantcloud.com
 - vagrantup.com
+- vercel.com
+- vercel-dns.com
+- vercel-insights.com
+- vercel-status.com
+- vercel-storage.com
 - vfsforgit.com
 - videojs.com
 - videopress.com
@@ -308,9 +319,12 @@ domain_suffix_set:
 - xamarin.com
 - yarnpkg.com
 - yogalayout.com
+- zeit-world.com
+- zeitworld.com
 - github.community
 - npm.community
 - archlinux.de
+- ai-sdk.dev
 - amp.dev
 - cloudwp.dev
 - dart.dev
@@ -327,11 +341,15 @@ domain_suffix_set:
 - pub.dev
 - sentry.dev
 - termux.dev
+- turborepo.dev
 - v8.dev
+- vercel.dev
 - vscode.dev
 - stackoverflow.email
 - visualstudio.eu
+- vercel.events
 - lfai.foundation
+- static.fun
 - jb.gg
 - discourse.group
 - opensource.guide
@@ -401,8 +419,10 @@ domain_suffix_set:
 - wasmer.io
 - webflow.io
 - compass.is
+- hyper.is
 - java
 - deno.land
+- vercel.live
 - embed.ly
 - ogp.me
 - appcenter.ms
@@ -461,6 +481,7 @@ domain_suffix_set:
 - vscode-webview.net
 - wixapps.net
 - wordpress.net
+- zeit-world.net
 - repo.new
 - 01.org
 - almalinux.org
@@ -558,6 +579,7 @@ domain_suffix_set:
 - mongodb.org
 - msys2.org
 - netfilter.org
+- nextjs.org
 - nftables.org
 - nginx.org
 - nix-community.org
@@ -621,6 +643,7 @@ domain_suffix_set:
 - swift.org
 - termux.org
 - tortoisegit.org
+- turborepo.org
 - ubuntuforums.org
 - universalscalablefirmware.org
 - v8project.org
@@ -637,6 +660,7 @@ domain_suffix_set:
 - wpewebkit.org
 - x.org
 - xfce.org
+- zeit-world.org
 - ziglang.org
 - zsh.org
 - archlinux.page
@@ -644,20 +668,29 @@ domain_suffix_set:
 - modperl.pl
 - hex.pm
 - hexdocs.pm
+- vercel.pub
 - docs.rs
 - rustup.rs
 - jetbrains.ru
 - tilda.ru
 - brew.sh
+- err.sh
+- now.sh
 - scoop.sh
+- skills.sh
+- title.sh
+- vercel.sh
+- zeit.sh
 - jetbrains.space
 - nix.store
+- vercel.store
 - jetbrains.team
 - dev.to
 - fastlane.tools
 - researchkit.tv
 - wordpress.tv
 - visualstudio.co.uk
+- zeit-world.co.uk
 - greenend.org.uk
 - framer.website
 - nixos.wiki

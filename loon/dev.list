@@ -1,5 +1,5 @@
-# Total: 660 rules
-# Last Updated: 2026-12-12T09:50:10.804101+00:00
+# Total: 693 rules
+# Last Updated: 2026-12-19T05:31:39.846413+00:00
 DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
 DOMAIN,docker-pinata-support.s3.amazonaws.com
 DOMAIN,github-cloud.s3.amazonaws.com
@@ -75,12 +75,15 @@ DOMAIN-SUFFIX,grazie.ai
 DOMAIN-SUFFIX,jetbrains.ai
 DOMAIN-SUFFIX,openvino.ai
 DOMAIN-SUFFIX,android
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,vercel.app
 DOMAIN-SUFFIX,vscodeedu.app
 DOMAIN-SUFFIX,ecr.aws
 DOMAIN-SUFFIX,fury.blog
 DOMAIN-SUFFIX,github.blog
 DOMAIN-SUFFIX,stackmod.blog
 DOMAIN-SUFFIX,stackoverflow.blog
+DOMAIN-SUFFIX,vercel.blog
 DOMAIN-SUFFIX,buck.build
 DOMAIN-SUFFIX,github.career
 DOMAIN-SUFFIX,fasttext.cc
@@ -92,6 +95,7 @@ DOMAIN-SUFFIX,youtrack.cloud
 DOMAIN-SUFFIX,fury.co
 DOMAIN-SUFFIX,stackoverflow.co
 DOMAIN-SUFFIX,visualstudio.co
+DOMAIN-SUFFIX,zeit.co
 DOMAIN-SUFFIX,accountkit.com
 DOMAIN-SUFFIX,acpica.com
 DOMAIN-SUFFIX,adventofcode.com
@@ -244,6 +248,7 @@ DOMAIN-SUFFIX,rocksdb.com
 DOMAIN-SUFFIX,safetycli.com
 DOMAIN-SUFFIX,sentry-cdn.com
 DOMAIN-SUFFIX,serverfault.com
+DOMAIN-SUFFIX,shadcn.com
 DOMAIN-SUFFIX,sourceforge.com
 DOMAIN-SUFFIX,sourcegraph.com
 DOMAIN-SUFFIX,sqlserveronlinux.com
@@ -278,8 +283,14 @@ DOMAIN-SUFFIX,unity.com
 DOMAIN-SUFFIX,unity3d.com
 DOMAIN-SUFFIX,unpkg.com
 DOMAIN-SUFFIX,uwpcommunitytoolkit.com
+DOMAIN-SUFFIX,v0.com
 DOMAIN-SUFFIX,vagrantcloud.com
 DOMAIN-SUFFIX,vagrantup.com
+DOMAIN-SUFFIX,vercel.com
+DOMAIN-SUFFIX,vercel-dns.com
+DOMAIN-SUFFIX,vercel-insights.com
+DOMAIN-SUFFIX,vercel-status.com
+DOMAIN-SUFFIX,vercel-storage.com
 DOMAIN-SUFFIX,vfsforgit.com
 DOMAIN-SUFFIX,videojs.com
 DOMAIN-SUFFIX,videopress.com
@@ -305,9 +316,12 @@ DOMAIN-SUFFIX,wpvip.com
 DOMAIN-SUFFIX,xamarin.com
 DOMAIN-SUFFIX,yarnpkg.com
 DOMAIN-SUFFIX,yogalayout.com
+DOMAIN-SUFFIX,zeit-world.com
+DOMAIN-SUFFIX,zeitworld.com
 DOMAIN-SUFFIX,github.community
 DOMAIN-SUFFIX,npm.community
 DOMAIN-SUFFIX,archlinux.de
+DOMAIN-SUFFIX,ai-sdk.dev
 DOMAIN-SUFFIX,amp.dev
 DOMAIN-SUFFIX,cloudwp.dev
 DOMAIN-SUFFIX,dart.dev
@@ -324,11 +338,15 @@ DOMAIN-SUFFIX,nix.dev
 DOMAIN-SUFFIX,pub.dev
 DOMAIN-SUFFIX,sentry.dev
 DOMAIN-SUFFIX,termux.dev
+DOMAIN-SUFFIX,turborepo.dev
 DOMAIN-SUFFIX,v8.dev
+DOMAIN-SUFFIX,vercel.dev
 DOMAIN-SUFFIX,vscode.dev
 DOMAIN-SUFFIX,stackoverflow.email
 DOMAIN-SUFFIX,visualstudio.eu
+DOMAIN-SUFFIX,vercel.events
 DOMAIN-SUFFIX,lfai.foundation
+DOMAIN-SUFFIX,static.fun
 DOMAIN-SUFFIX,jb.gg
 DOMAIN-SUFFIX,discourse.group
 DOMAIN-SUFFIX,opensource.guide
@@ -398,8 +416,10 @@ DOMAIN-SUFFIX,wapm.io
 DOMAIN-SUFFIX,wasmer.io
 DOMAIN-SUFFIX,webflow.io
 DOMAIN-SUFFIX,compass.is
+DOMAIN-SUFFIX,hyper.is
 DOMAIN-SUFFIX,java
 DOMAIN-SUFFIX,deno.land
+DOMAIN-SUFFIX,vercel.live
 DOMAIN-SUFFIX,embed.ly
 DOMAIN-SUFFIX,ogp.me
 DOMAIN-SUFFIX,appcenter.ms
@@ -458,6 +478,7 @@ DOMAIN-SUFFIX,vscode-unpkg.net
 DOMAIN-SUFFIX,vscode-webview.net
 DOMAIN-SUFFIX,wixapps.net
 DOMAIN-SUFFIX,wordpress.net
+DOMAIN-SUFFIX,zeit-world.net
 DOMAIN-SUFFIX,repo.new
 DOMAIN-SUFFIX,01.org
 DOMAIN-SUFFIX,almalinux.org
@@ -555,6 +576,7 @@ DOMAIN-SUFFIX,mochajs.org
 DOMAIN-SUFFIX,mongodb.org
 DOMAIN-SUFFIX,msys2.org
 DOMAIN-SUFFIX,netfilter.org
+DOMAIN-SUFFIX,nextjs.org
 DOMAIN-SUFFIX,nftables.org
 DOMAIN-SUFFIX,nginx.org
 DOMAIN-SUFFIX,nix-community.org
@@ -618,6 +640,7 @@ DOMAIN-SUFFIX,stackage.org
 DOMAIN-SUFFIX,swift.org
 DOMAIN-SUFFIX,termux.org
 DOMAIN-SUFFIX,tortoisegit.org
+DOMAIN-SUFFIX,turborepo.org
 DOMAIN-SUFFIX,ubuntuforums.org
 DOMAIN-SUFFIX,universalscalablefirmware.org
 DOMAIN-SUFFIX,v8project.org
@@ -634,6 +657,7 @@ DOMAIN-SUFFIX,wordpress.org
 DOMAIN-SUFFIX,wpewebkit.org
 DOMAIN-SUFFIX,x.org
 DOMAIN-SUFFIX,xfce.org
+DOMAIN-SUFFIX,zeit-world.org
 DOMAIN-SUFFIX,ziglang.org
 DOMAIN-SUFFIX,zsh.org
 DOMAIN-SUFFIX,archlinux.page
@@ -641,20 +665,29 @@ DOMAIN-SUFFIX,codeberg.page
 DOMAIN-SUFFIX,modperl.pl
 DOMAIN-SUFFIX,hex.pm
 DOMAIN-SUFFIX,hexdocs.pm
+DOMAIN-SUFFIX,vercel.pub
 DOMAIN-SUFFIX,docs.rs
 DOMAIN-SUFFIX,rustup.rs
 DOMAIN-SUFFIX,jetbrains.ru
 DOMAIN-SUFFIX,tilda.ru
 DOMAIN-SUFFIX,brew.sh
+DOMAIN-SUFFIX,err.sh
+DOMAIN-SUFFIX,now.sh
 DOMAIN-SUFFIX,scoop.sh
+DOMAIN-SUFFIX,skills.sh
+DOMAIN-SUFFIX,title.sh
+DOMAIN-SUFFIX,vercel.sh
+DOMAIN-SUFFIX,zeit.sh
 DOMAIN-SUFFIX,jetbrains.space
 DOMAIN-SUFFIX,nix.store
+DOMAIN-SUFFIX,vercel.store
 DOMAIN-SUFFIX,jetbrains.team
 DOMAIN-SUFFIX,dev.to
 DOMAIN-SUFFIX,fastlane.tools
 DOMAIN-SUFFIX,researchkit.tv
 DOMAIN-SUFFIX,wordpress.tv
 DOMAIN-SUFFIX,visualstudio.co.uk
+DOMAIN-SUFFIX,zeit-world.co.uk
 DOMAIN-SUFFIX,greenend.org.uk
 DOMAIN-SUFFIX,framer.website
 DOMAIN-SUFFIX,nixos.wiki
