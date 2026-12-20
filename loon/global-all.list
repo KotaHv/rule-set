@@ -1,5 +1,5 @@
-# Total: 6430 rules
-# Last Updated: 2026-12-08T18:55:00.211137+00:00
+# Total: 6450 rules
+# Last Updated: 2026-12-20T12:44:17.367678+00:00
 DOMAIN,mirror.bg.host.ag
 DOMAIN,mirror.host.ag
 DOMAIN,static.jup.ag
@@ -3207,6 +3207,7 @@ DOMAIN-SUFFIX,appmifile.com
 DOMAIN-SUFFIX,appsflyersdk.com
 DOMAIN-SUFFIX,appspot.com
 DOMAIN-SUFFIX,aptoide.com
+DOMAIN-SUFFIX,arcane.com
 DOMAIN-SUFFIX,ipfs.arching-kaos.com
 DOMAIN-SUFFIX,images.arcpublishing.com
 DOMAIN-SUFFIX,arcraiders.com
@@ -3274,6 +3275,7 @@ DOMAIN-SUFFIX,badoo.com
 DOMAIN-SUFFIX,badoocdn.com
 DOMAIN-SUFFIX,bamgrid.com
 DOMAIN-SUFFIX,bandcamp.com
+DOMAIN-SUFFIX,bandletale.com
 DOMAIN-SUFFIX,bandwagonhost.com
 DOMAIN-SUFFIX,bang.com
 DOMAIN-SUFFIX,battlebreakers.com
@@ -3469,6 +3471,7 @@ DOMAIN-SUFFIX,coingecko.com
 DOMAIN-SUFFIX,coinmarketcap.com
 DOMAIN-SUFFIX,colliderimages.com
 DOMAIN-SUFFIX,commandandconquer.com
+DOMAIN-SUFFIX,competetft.com
 DOMAIN-SUFFIX,conquerwithcharacter.com
 DOMAIN-SUFFIX,mirror.constant.com
 DOMAIN-SUFFIX,containersonaws.com
@@ -3622,6 +3625,7 @@ DOMAIN-SUFFIX,electronicarts.com
 DOMAIN-SUFFIX,els-cdn.com
 DOMAIN-SUFFIX,embark-studios.com
 DOMAIN-SUFFIX,embedgram.com
+DOMAIN-SUFFIX,emea-competitiveops.com
 DOMAIN-SUFFIX,encoretvb.com
 DOMAIN-SUFFIX,engadget.com
 DOMAIN-SUFFIX,ensighten.com
@@ -3859,6 +3863,7 @@ DOMAIN-SUFFIX,heroesofthestorm.com
 DOMAIN-SUFFIX,heroku.com
 DOMAIN-SUFFIX,herokuapp.com
 DOMAIN-SUFFIX,hetzner.com
+DOMAIN-SUFFIX,hextechmayhem.com
 DOMAIN-SUFFIX,hgagecdn.com
 DOMAIN-SUFFIX,hgasm1.com
 DOMAIN-SUFFIX,hgasm2.com
@@ -4404,6 +4409,8 @@ DOMAIN-SUFFIX,playhearthstone.com
 DOMAIN-SUFFIX,playnintendo.com
 DOMAIN-SUFFIX,playoverwatch.com
 DOMAIN-SUFFIX,playparagon.com
+DOMAIN-SUFFIX,playriftbound.com
+DOMAIN-SUFFIX,playruneterra.com
 DOMAIN-SUFFIX,playstation.com
 DOMAIN-SUFFIX,playstationnetwork.com
 DOMAIN-SUFFIX,playvalorant.com
@@ -4539,10 +4546,14 @@ DOMAIN-SUFFIX,returnyoutubedislikeapi.com
 DOMAIN-SUFFIX,reuters.com
 DOMAIN-SUFFIX,riot.com
 DOMAIN-SUFFIX,riot-games.com
+DOMAIN-SUFFIX,riotcdn.com
+DOMAIN-SUFFIX,riotesports.com
+DOMAIN-SUFFIX,riotesportsdata.com
 DOMAIN-SUFFIX,riotforgegames.com
 DOMAIN-SUFFIX,riotgames.com
 DOMAIN-SUFFIX,riotpin.com
 DOMAIN-SUFFIX,riotpoints.com
+DOMAIN-SUFFIX,riotsports.com
 DOMAIN-SUFFIX,rlcdn.com
 DOMAIN-SUFFIX,ro-blox.com
 DOMAIN-SUFFIX,roadblocks.com
@@ -4649,6 +4660,7 @@ DOMAIN-SUFFIX,snzypic.com
 DOMAIN-SUFFIX,socdm.com
 DOMAIN-SUFFIX,softonic.com
 DOMAIN-SUFFIX,solidstate.com
+DOMAIN-SUFFIX,songofnunu.com
 DOMAIN-SUFFIX,sonyentertainmentnetwork.com
 DOMAIN-SUFFIX,img.sooplive.com
 DOMAIN-SUFFIX,sophos.com
@@ -4772,6 +4784,7 @@ DOMAIN-SUFFIX,talkcc.com
 DOMAIN-SUFFIX,targetimg1.com
 DOMAIN-SUFFIX,tarkov.com
 DOMAIN-SUFFIX,tdesktop.com
+DOMAIN-SUFFIX,teamfighttactics.com
 DOMAIN-SUFFIX,teamneedforspeed.com
 DOMAIN-SUFFIX,teamtailor-cdn.com
 DOMAIN-SUFFIX,techpowerup.com
@@ -4779,6 +4792,7 @@ DOMAIN-SUFFIX,techspot.com
 DOMAIN-SUFFIX,tedcdn.com
 DOMAIN-SUFFIX,tegrazone.com
 DOMAIN-SUFFIX,tellmewhygame.com
+DOMAIN-SUFFIX,tellstones.com
 DOMAIN-SUFFIX,tenor.com
 DOMAIN-SUFFIX,teo-rum.com
 DOMAIN-SUFFIX,terabox.com
@@ -4796,6 +4810,7 @@ DOMAIN-SUFFIX,mirror.thegigabit.com
 DOMAIN-SUFFIX,theguardian.com
 DOMAIN-SUFFIX,theinitium.com
 DOMAIN-SUFFIX,thelegendarystarfy.com
+DOMAIN-SUFFIX,themageseeker.com
 DOMAIN-SUFFIX,theplatform.com
 DOMAIN-SUFFIX,theregister.com
 DOMAIN-SUFFIX,thesaurus.com
@@ -4917,6 +4932,7 @@ DOMAIN-SUFFIX,uvcdn.com
 DOMAIN-SUFFIX,v2ex.com
 DOMAIN-SUFFIX,v2ray.com
 DOMAIN-SUFFIX,valnetcdn.com
+DOMAIN-SUFFIX,valorantesports.com
 DOMAIN-SUFFIX,valvesoftware.com
 DOMAIN-SUFFIX,vancdn.com
 DOMAIN-SUFFIX,vanillicon.com
@@ -5004,6 +5020,7 @@ DOMAIN-SUFFIX,wikipedia.com
 DOMAIN-SUFFIX,wikiplus-app.com
 DOMAIN-SUFFIX,wikissl.com
 DOMAIN-SUFFIX,wikiwand.com
+DOMAIN-SUFFIX,wildriftesports.com
 DOMAIN-SUFFIX,windy.com
 DOMAIN-SUFFIX,winudf.com
 DOMAIN-SUFFIX,wireguard.com
@@ -5378,7 +5395,9 @@ DOMAIN-SUFFIX,quay.io
 DOMAIN-SUFFIX,raygun.io
 DOMAIN-SUFFIX,readthedocs.io
 DOMAIN-SUFFIX,readwise.io
+DOMAIN-SUFFIX,rgmerch.io
 DOMAIN-SUFFIX,rgpub.io
+DOMAIN-SUFFIX,riotgames.io
 DOMAIN-SUFFIX,cdn.runcloud.io
 DOMAIN-SUFFIX,cdn.manage.runcloud.io
 DOMAIN-SUFFIX,saltyfish.io
@@ -5761,6 +5780,7 @@ DOMAIN-SUFFIX,quad9.net
 DOMAIN-SUFFIX,quoracdn.net
 DOMAIN-SUFFIX,rayark.net
 DOMAIN-SUFFIX,rbxinfra.net
+DOMAIN-SUFFIX,rdatasrv.net
 DOMAIN-SUFFIX,reasoningtheory.net
 DOMAIN-SUFFIX,recaptcha.net
 DOMAIN-SUFFIX,redcdn.net

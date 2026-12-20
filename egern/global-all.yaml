@@ -1,5 +1,5 @@
-# Total: 6366 rules
-# Last Updated: 2026-12-08T18:55:00.211137+00:00
+# Total: 6386 rules
+# Last Updated: 2026-12-20T12:44:17.367678+00:00
 no_resolve: true
 domain_set:
 - mirror.bg.host.ag
@@ -3210,6 +3210,7 @@ domain_suffix_set:
 - appsflyersdk.com
 - appspot.com
 - aptoide.com
+- arcane.com
 - ipfs.arching-kaos.com
 - images.arcpublishing.com
 - arcraiders.com
@@ -3277,6 +3278,7 @@ domain_suffix_set:
 - badoocdn.com
 - bamgrid.com
 - bandcamp.com
+- bandletale.com
 - bandwagonhost.com
 - bang.com
 - battlebreakers.com
@@ -3472,6 +3474,7 @@ domain_suffix_set:
 - coinmarketcap.com
 - colliderimages.com
 - commandandconquer.com
+- competetft.com
 - conquerwithcharacter.com
 - mirror.constant.com
 - containersonaws.com
@@ -3625,6 +3628,7 @@ domain_suffix_set:
 - els-cdn.com
 - embark-studios.com
 - embedgram.com
+- emea-competitiveops.com
 - encoretvb.com
 - engadget.com
 - ensighten.com
@@ -3862,6 +3866,7 @@ domain_suffix_set:
 - heroku.com
 - herokuapp.com
 - hetzner.com
+- hextechmayhem.com
 - hgagecdn.com
 - hgasm1.com
 - hgasm2.com
@@ -4407,6 +4412,8 @@ domain_suffix_set:
 - playnintendo.com
 - playoverwatch.com
 - playparagon.com
+- playriftbound.com
+- playruneterra.com
 - playstation.com
 - playstationnetwork.com
 - playvalorant.com
@@ -4542,10 +4549,14 @@ domain_suffix_set:
 - reuters.com
 - riot.com
 - riot-games.com
+- riotcdn.com
+- riotesports.com
+- riotesportsdata.com
 - riotforgegames.com
 - riotgames.com
 - riotpin.com
 - riotpoints.com
+- riotsports.com
 - rlcdn.com
 - ro-blox.com
 - roadblocks.com
@@ -4652,6 +4663,7 @@ domain_suffix_set:
 - socdm.com
 - softonic.com
 - solidstate.com
+- songofnunu.com
 - sonyentertainmentnetwork.com
 - img.sooplive.com
 - sophos.com
@@ -4775,6 +4787,7 @@ domain_suffix_set:
 - targetimg1.com
 - tarkov.com
 - tdesktop.com
+- teamfighttactics.com
 - teamneedforspeed.com
 - teamtailor-cdn.com
 - techpowerup.com
@@ -4782,6 +4795,7 @@ domain_suffix_set:
 - tedcdn.com
 - tegrazone.com
 - tellmewhygame.com
+- tellstones.com
 - tenor.com
 - teo-rum.com
 - terabox.com
@@ -4799,6 +4813,7 @@ domain_suffix_set:
 - theguardian.com
 - theinitium.com
 - thelegendarystarfy.com
+- themageseeker.com
 - theplatform.com
 - theregister.com
 - thesaurus.com
@@ -4920,6 +4935,7 @@ domain_suffix_set:
 - v2ex.com
 - v2ray.com
 - valnetcdn.com
+- valorantesports.com
 - valvesoftware.com
 - vancdn.com
 - vanillicon.com
@@ -5007,6 +5023,7 @@ domain_suffix_set:
 - wikiplus-app.com
 - wikissl.com
 - wikiwand.com
+- wildriftesports.com
 - windy.com
 - winudf.com
 - wireguard.com
@@ -5381,7 +5398,9 @@ domain_suffix_set:
 - raygun.io
 - readthedocs.io
 - readwise.io
+- rgmerch.io
 - rgpub.io
+- riotgames.io
 - cdn.runcloud.io
 - cdn.manage.runcloud.io
 - saltyfish.io
@@ -5764,6 +5783,7 @@ domain_suffix_set:
 - quoracdn.net
 - rayark.net
 - rbxinfra.net
+- rdatasrv.net
 - reasoningtheory.net
 - recaptcha.net
 - redcdn.net
