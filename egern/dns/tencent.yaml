@@ -1,7 +1,8 @@
-# Total: 47 rules
-# Last Updated: 2026-12-17T22:20:43.925806+00:00
+# Total: 50 rules
+# Last Updated: 2026-12-23T14:09:23.944392+00:00
 no_resolve: true
 domain_set:
+- mpvideo.qpic.cn
 - url.cn
 domain_suffix_set:
 - cdn-go.cn
@@ -10,6 +11,7 @@ domain_suffix_set:
 - qq.com.cn
 - tencent.com.cn
 - wegame.com.cn
+- werepository.com.cn
 - dnspod.cn
 - gtimg.cn
 - roblox.cn
@@ -46,6 +48,7 @@ domain_suffix_set:
 - weixin.com
 - weixinbridge.com
 - weiyun.com
+- wxlivecdn.com
 - cnb.cool
 - coding.net
 - smtcdns.net

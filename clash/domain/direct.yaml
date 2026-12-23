@@ -1,5 +1,5 @@
-# Total: 1129 rules
-# Last Updated: 2026-12-17T22:21:42.309162+00:00
+# Total: 1132 rules
+# Last Updated: 2026-12-23T14:10:40.268794+00:00
 'payload':
 - 'captive.apple.com'
 - 'instant.arubanetworks.com'
@@ -153,6 +153,7 @@
 - '+.56.com'
 - '+.58.com'
 - '+.66rpg.com'
+- '+.71edge.com'
 - '+.7k7k.com'
 - '+.7road.com'
 - '+.8686c.com'
@@ -835,6 +836,7 @@
 - '+.wo1wan.com'
 - '+.wpscdn.com'
 - '+.wukong.com'
+- '+.wxlivecdn.com'
 - '+.xd.com'
 - '+.xhlsgs.com'
 - '+.xhscdn.com'
@@ -971,6 +973,7 @@
 - '+.360.net'
 - '+.37wan.net'
 - '+.39.net'
+- '+.71edge.net'
 - '+.ali213.net'
 - '+.alikunlun.net'
 - '+.aliyundrive.net'
