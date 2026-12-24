@@ -1,5 +1,5 @@
-# Total: 4733 rules
-# Last Updated: 2026-12-17T22:20:42.725724+00:00
+# Total: 4734 rules
+# Last Updated: 2026-12-24T19:02:31.654552+00:00
 no_resolve: true
 domain_set:
 - rules.ac
@@ -599,6 +599,7 @@ domain_set:
 - cdn.cnn.com
 - lightning.cnn.com
 - media.cnn.com
+- cdn.cnstrc.com
 - cdn.cnx-software.com
 - cdn.codeblackbelt.com
 - static-assets.codecademy.com

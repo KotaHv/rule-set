@@ -1,5 +1,5 @@
-# Total: 692 rules
-# Last Updated: 2026-12-19T05:31:39.846413+00:00
+# Total: 694 rules
+# Last Updated: 2026-12-24T19:02:31.760575+00:00
 'payload':
 - 'gitlab-assets.oss-cn-hongkong.aliyuncs.com'
 - 'docker-pinata-support.s3.amazonaws.com'
@@ -288,6 +288,7 @@
 - '+.vagrantcloud.com'
 - '+.vagrantup.com'
 - '+.vercel.com'
+- '+.vercel-analytics.com'
 - '+.vercel-dns.com'
 - '+.vercel-insights.com'
 - '+.vercel-status.com'
@@ -420,6 +421,7 @@
 - '+.hyper.is'
 - '+.java'
 - '+.deno.land'
+- '+.vercel.link'
 - '+.vercel.live'
 - '+.embed.ly'
 - '+.ogp.me'

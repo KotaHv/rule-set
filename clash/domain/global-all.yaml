@@ -1,5 +1,5 @@
-# Total: 6300 rules
-# Last Updated: 2026-12-20T12:44:17.367678+00:00
+# Total: 6301 rules
+# Last Updated: 2026-12-24T19:03:42.308414+00:00
 'payload':
 - 'mirror.bg.host.ag'
 - 'mirror.host.ag'
@@ -536,6 +536,7 @@
 - 'embed-audio.cnevids.com'
 - 'player.cnevids.com'
 - 'player-frontend.cnevids.com'
+- 'cdn.cnstrc.com'
 - 'cdn.cnx-software.com'
 - 'cdn.codeblackbelt.com'
 - 'static-assets.codecademy.com'

@@ -1,5 +1,5 @@
-# Total: 12 rules
-# Last Updated: 2026-10-26T14:13:53.533241+00:00
+# Total: 13 rules
+# Last Updated: 2026-12-24T19:02:31.794626+00:00
 no_resolve: true
 domain_suffix_set:
 - reddit.com
@@ -11,6 +11,7 @@ domain_suffix_set:
 - redditspace.com
 - redditstatic.com
 - redditstatus.com
+- reddituploads.com
 - redd.it
 - reddit.app.link
 - reddit.map.fastly.net

@@ -1,5 +1,5 @@
-# Total: 12 rules
-# Last Updated: 2026-10-26T14:13:53.521092+00:00
+# Total: 13 rules
+# Last Updated: 2026-12-24T19:02:31.794626+00:00
 'payload':
 - '+.reddit.com'
 - '+.redditblog.com'
@@ -10,6 +10,7 @@
 - '+.redditspace.com'
 - '+.redditstatic.com'
 - '+.redditstatus.com'
+- '+.reddituploads.com'
 - '+.redd.it'
 - '+.reddit.app.link'
 - '+.reddit.map.fastly.net'
