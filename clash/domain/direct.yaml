@@ -1,5 +1,5 @@
-# Total: 1132 rules
-# Last Updated: 2026-12-23T14:10:40.268794+00:00
+# Total: 1133 rules
+# Last Updated: 2026-12-26T22:13:17.650711+00:00
 'payload':
 - 'captive.apple.com'
 - 'instant.arubanetworks.com'
@@ -747,6 +747,7 @@
 - '+.springer.com'
 - '+.springernature.com'
 - '+.sspai.com'
+- '+.ssrcdn.com'
 - '+.steamchina.com'
 - '+.cm.steampowered.com'
 - '+.suning.com'

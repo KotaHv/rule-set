@@ -1,5 +1,5 @@
-# Total: 6387 rules
-# Last Updated: 2026-12-24T19:03:42.308414+00:00
+# Total: 6388 rules
+# Last Updated: 2026-12-26T22:13:17.724216+00:00
 no_resolve: true
 domain_set:
 - mirror.bg.host.ag
@@ -271,7 +271,6 @@ domain_set:
 - seo-wp.airdroid.com
 - time.akamai.com
 - mirror.alastyr.com
-- mirrors.aliyun.com
 - cdn.allkeyshop.com
 - widget.allkeyshop.com
 - oaos-resources.allstate.com
@@ -978,6 +977,7 @@ domain_set:
 - download-cdn.jetbrains.com
 - downloads.marketplace.jetbrains.com
 - cdn.jetphotos.com
+- media.jewelfeed.com
 - speedmedia2.jfrog.com
 - cdn.jitbit.com
 - cdn.joinhoney.com
@@ -3626,6 +3626,7 @@ domain_suffix_set:
 - elasticbeanstalk.com
 - elderscrolls.com
 - electronicarts.com
+- elfsightcdn.com
 - els-cdn.com
 - embark-studios.com
 - embedgram.com

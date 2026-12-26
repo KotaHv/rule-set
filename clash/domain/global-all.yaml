@@ -1,5 +1,5 @@
-# Total: 6301 rules
-# Last Updated: 2026-12-24T19:03:42.308414+00:00
+# Total: 6302 rules
+# Last Updated: 2026-12-26T22:13:17.724216+00:00
 'payload':
 - 'mirror.bg.host.ag'
 - 'mirror.host.ag'
@@ -270,7 +270,6 @@
 - 'seo-wp.airdroid.com'
 - 'time.akamai.com'
 - 'mirror.alastyr.com'
-- 'mirrors.aliyun.com'
 - 'cdn.allkeyshop.com'
 - 'widget.allkeyshop.com'
 - 'oaos-resources.allstate.com'
@@ -977,6 +976,7 @@
 - 'download-cdn.jetbrains.com'
 - 'downloads.marketplace.jetbrains.com'
 - 'cdn.jetphotos.com'
+- 'media.jewelfeed.com'
 - 'speedmedia2.jfrog.com'
 - 'cdn.jitbit.com'
 - 'cdn.joinhoney.com'
@@ -3624,6 +3624,7 @@
 - '+.elasticbeanstalk.com'
 - '+.elderscrolls.com'
 - '+.electronicarts.com'
+- '+.elfsightcdn.com'
 - '+.els-cdn.com'
 - '+.embark-studios.com'
 - '+.embedgram.com'

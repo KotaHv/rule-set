@@ -1,7 +1,6 @@
-# Total: 50 rules
-# Last Updated: 2026-12-23T14:09:23.944392+00:00
+# Total: 51 rules
+# Last Updated: 2026-12-26T22:12:19.178233+00:00
 'payload':
-- 'mpvideo.qpic.cn'
 - 'url.cn'
 - '+.cdn-go.cn'
 - '+.codehub.cn'
@@ -12,6 +11,8 @@
 - '+.werepository.com.cn'
 - '+.dnspod.cn'
 - '+.gtimg.cn'
+- '+.qlogo.cn'
+- '+.qpic.cn'
 - '+.roblox.cn'
 - '+.robloxdev.cn'
 - '+.tencent-cloud.cn'
