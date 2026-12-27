@@ -1,5 +1,5 @@
-# Total: 6302 rules
-# Last Updated: 2026-12-26T22:13:17.724216+00:00
+# Total: 6306 rules
+# Last Updated: 2026-12-27T13:46:42.326318+00:00
 'payload':
 - 'mirror.bg.host.ag'
 - 'mirror.host.ag'
@@ -847,6 +847,7 @@
 - 'fa.gsma.com'
 - 'fdn.gsmarena.com'
 - 'fdn2.gsmarena.com'
+- 'img.gurenla.com'
 - 'image.gyutto.com'
 - 'assets.habr.com'
 - 'cache.hackedfreegames.com'
@@ -1438,6 +1439,7 @@
 - 'cdn-eu.readspeaker.com'
 - 'cdn-us.readspeaker.com'
 - 'vte-eu.readspeaker.com'
+- 'wwwfile.realtek.com'
 - 'cached.rebuyengine.com'
 - 'cdn.rebuyengine.com'
 - 'cms.recordedfuture.com'
@@ -2796,6 +2798,7 @@
 - 'ossmirror.mycloud.services'
 - 'imgfile.shop'
 - 'p.inari.site'
+- 'cdn.jjdsn.site'
 - 'dl.pikpak.site'
 - 'res2.weblium.site'
 - 'cdn.birdie.so'
@@ -3310,6 +3313,7 @@
 - '+.betterstackcdn.com'
 - '+.bftuvip.com'
 - '+.bfzypic.com'
+- '+.bgbstatic.com'
 - '+.bgstatic.com'
 - '+.bibox.com'
 - '+.biccam.com'

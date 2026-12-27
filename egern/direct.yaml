@@ -1,5 +1,5 @@
-# Total: 1146 rules
-# Last Updated: 2026-12-26T22:13:17.650711+00:00
+# Total: 1183 rules
+# Last Updated: 2026-12-27T13:46:42.249027+00:00
 no_resolve: true
 domain_set:
 - captive.apple.com
@@ -14,6 +14,7 @@ domain_set:
 - console.gl-inet.com
 - ocsp.globalsign.com
 - ocsp2.globalsign.com
+- mirrors.huaweicloud.com
 - app.jianguoyun.com
 - comet.jianguoyun.com
 - www.layuicdn.com
@@ -112,6 +113,8 @@ domain_suffix_set:
 - 115cdn.com
 - 115img.com
 - 12306.com
+- 123684.com
+- 123865.com
 - 123pan.com
 - 123u.com
 - 126.com
@@ -165,6 +168,11 @@ domain_suffix_set:
 - 95588.com
 - 9xgame.com
 - 9xiu.com
+- appldnld.g.aaplimg.com
+- iosapps.itunes.g.aaplimg.com
+- osxapps.itunes.g.aaplimg.com
+- swcdn.g.aaplimg.com
+- cds-cdn.v.aaplimg.com
 - abchina.com
 - acgvideo.com
 - activity-zhendingtech.com
@@ -194,6 +202,8 @@ domain_suffix_set:
 - aliyun.com
 - aliyuncs.com
 - aliyundrive.com
+- allawnfs.com
+- allawnofs.com
 - 71.am.com
 - amap.com
 - amemv.com
@@ -201,7 +211,22 @@ domain_suffix_set:
 - anjuke.com
 - anticheatexpert.com
 - antpcdn.com
+- adcdownload.apple.com
+- appldnld.apple.com
+- cds.apple.com
+- cdsassets.apple.com
+- download.developer.apple.com
+- devstreaming-cdn.apple.com
+- aod.itunes.apple.com
+- iosapps.itunes.apple.com
+- mvod.itunes.apple.com
+- osxapps.itunes.apple.com
+- streamingaudio.itunes.apple.com
 - lcdn-locator.apple.com
+- mesu.apple.com
+- oscdn.apple.com
+- swcdn.apple.com
+- swdist.apple.com
 - appsimg.com
 - arknights.com
 - astral-vector.com
@@ -267,6 +292,8 @@ domain_suffix_set:
 - ccrgt.com
 - cctv.com
 - cctvpic.com
+- updates.cdn-apple.com
+- updates-http.cdn-apple.com
 - cdngslb.com
 - cdnjtzy.com
 - cgpeers.com
@@ -578,6 +605,12 @@ domain_suffix_set:
 - mi-idc.com
 - mi-img.com
 - dl.delivery.mp.microsoft.com
+- officecdn.microsoft.com
+- officecdnmac.microsoft.com
+- download.prss.microsoft.com
+- downloads.prss.microsoft.com
+- storeedge.microsoft.com
+- download.visualstudio.microsoft.com
 - midasbuy.com
 - migucloud.com
 - miguvideo.com
@@ -834,6 +867,7 @@ domain_suffix_set:
 - weiyun.com
 - wifi8.com
 - wiley.com
+- download.windowsupdate.com
 - wmsjsteam.com
 - wmupd.com
 - wo1wan.com
@@ -1000,6 +1034,7 @@ domain_suffix_set:
 - coolapkmarket.net
 - csdn.net
 - cz88.net
+- dbankedge.net
 - discfan.net
 - dizzylab.net
 - duba.net
@@ -1025,6 +1060,8 @@ domain_suffix_set:
 - netstatic.net
 - nextworkshop.net
 - nicept.net
+- b.c2r.ts.cdn.office.net
+- f.c2r.ts.cdn.office.net
 - oneplus.net
 - oray.net
 - oschina.net

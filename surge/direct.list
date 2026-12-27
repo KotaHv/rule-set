@@ -1,5 +1,5 @@
-# Total: 1150 rules
-# Last Updated: 2026-12-26T22:13:17.650711+00:00
+# Total: 1187 rules
+# Last Updated: 2026-12-27T13:46:42.249027+00:00
 DOMAIN,captive.apple.com
 DOMAIN,instant.arubanetworks.com
 DOMAIN,setmeup.arubanetworks.com
@@ -12,6 +12,7 @@ DOMAIN,ubisoftconnect.eo-edgefunctions7.com
 DOMAIN,console.gl-inet.com
 DOMAIN,ocsp.globalsign.com
 DOMAIN,ocsp2.globalsign.com
+DOMAIN,mirrors.huaweicloud.com
 DOMAIN,app.jianguoyun.com
 DOMAIN,comet.jianguoyun.com
 DOMAIN,www.layuicdn.com
@@ -109,6 +110,8 @@ DOMAIN-SUFFIX,115.com
 DOMAIN-SUFFIX,115cdn.com
 DOMAIN-SUFFIX,115img.com
 DOMAIN-SUFFIX,12306.com
+DOMAIN-SUFFIX,123684.com
+DOMAIN-SUFFIX,123865.com
 DOMAIN-SUFFIX,123pan.com
 DOMAIN-SUFFIX,123u.com
 DOMAIN-SUFFIX,126.com
@@ -162,6 +165,11 @@ DOMAIN-SUFFIX,95516.com
 DOMAIN-SUFFIX,95588.com
 DOMAIN-SUFFIX,9xgame.com
 DOMAIN-SUFFIX,9xiu.com
+DOMAIN-SUFFIX,appldnld.g.aaplimg.com
+DOMAIN-SUFFIX,iosapps.itunes.g.aaplimg.com
+DOMAIN-SUFFIX,osxapps.itunes.g.aaplimg.com
+DOMAIN-SUFFIX,swcdn.g.aaplimg.com
+DOMAIN-SUFFIX,cds-cdn.v.aaplimg.com
 DOMAIN-SUFFIX,abchina.com
 DOMAIN-SUFFIX,acgvideo.com
 DOMAIN-SUFFIX,activity-zhendingtech.com
@@ -191,6 +199,8 @@ DOMAIN-SUFFIX,alipayobjects.com
 DOMAIN-SUFFIX,aliyun.com
 DOMAIN-SUFFIX,aliyuncs.com
 DOMAIN-SUFFIX,aliyundrive.com
+DOMAIN-SUFFIX,allawnfs.com
+DOMAIN-SUFFIX,allawnofs.com
 DOMAIN-SUFFIX,71.am.com
 DOMAIN-SUFFIX,amap.com
 DOMAIN-SUFFIX,amemv.com
@@ -198,7 +208,22 @@ DOMAIN-SUFFIX,amzndns-cn.com
 DOMAIN-SUFFIX,anjuke.com
 DOMAIN-SUFFIX,anticheatexpert.com
 DOMAIN-SUFFIX,antpcdn.com
+DOMAIN-SUFFIX,adcdownload.apple.com
+DOMAIN-SUFFIX,appldnld.apple.com
+DOMAIN-SUFFIX,cds.apple.com
+DOMAIN-SUFFIX,cdsassets.apple.com
+DOMAIN-SUFFIX,download.developer.apple.com
+DOMAIN-SUFFIX,devstreaming-cdn.apple.com
+DOMAIN-SUFFIX,aod.itunes.apple.com
+DOMAIN-SUFFIX,iosapps.itunes.apple.com
+DOMAIN-SUFFIX,mvod.itunes.apple.com
+DOMAIN-SUFFIX,osxapps.itunes.apple.com
+DOMAIN-SUFFIX,streamingaudio.itunes.apple.com
 DOMAIN-SUFFIX,lcdn-locator.apple.com
+DOMAIN-SUFFIX,mesu.apple.com
+DOMAIN-SUFFIX,oscdn.apple.com
+DOMAIN-SUFFIX,swcdn.apple.com
+DOMAIN-SUFFIX,swdist.apple.com
 DOMAIN-SUFFIX,appsimg.com
 DOMAIN-SUFFIX,arknights.com
 DOMAIN-SUFFIX,astral-vector.com
@@ -264,6 +289,8 @@ DOMAIN-SUFFIX,ccgslb.com
 DOMAIN-SUFFIX,ccrgt.com
 DOMAIN-SUFFIX,cctv.com
 DOMAIN-SUFFIX,cctvpic.com
+DOMAIN-SUFFIX,updates.cdn-apple.com
+DOMAIN-SUFFIX,updates-http.cdn-apple.com
 DOMAIN-SUFFIX,cdngslb.com
 DOMAIN-SUFFIX,cdnjtzy.com
 DOMAIN-SUFFIX,cgpeers.com
@@ -575,6 +602,12 @@ DOMAIN-SUFFIX,mi-fds.com
 DOMAIN-SUFFIX,mi-idc.com
 DOMAIN-SUFFIX,mi-img.com
 DOMAIN-SUFFIX,dl.delivery.mp.microsoft.com
+DOMAIN-SUFFIX,officecdn.microsoft.com
+DOMAIN-SUFFIX,officecdnmac.microsoft.com
+DOMAIN-SUFFIX,download.prss.microsoft.com
+DOMAIN-SUFFIX,downloads.prss.microsoft.com
+DOMAIN-SUFFIX,storeedge.microsoft.com
+DOMAIN-SUFFIX,download.visualstudio.microsoft.com
 DOMAIN-SUFFIX,midasbuy.com
 DOMAIN-SUFFIX,migucloud.com
 DOMAIN-SUFFIX,miguvideo.com
@@ -831,6 +864,7 @@ DOMAIN-SUFFIX,weixinbridge.com
 DOMAIN-SUFFIX,weiyun.com
 DOMAIN-SUFFIX,wifi8.com
 DOMAIN-SUFFIX,wiley.com
+DOMAIN-SUFFIX,download.windowsupdate.com
 DOMAIN-SUFFIX,wmsjsteam.com
 DOMAIN-SUFFIX,wmupd.com
 DOMAIN-SUFFIX,wo1wan.com
@@ -997,6 +1031,7 @@ DOMAIN-SUFFIX,coding.net
 DOMAIN-SUFFIX,coolapkmarket.net
 DOMAIN-SUFFIX,csdn.net
 DOMAIN-SUFFIX,cz88.net
+DOMAIN-SUFFIX,dbankedge.net
 DOMAIN-SUFFIX,discfan.net
 DOMAIN-SUFFIX,dizzylab.net
 DOMAIN-SUFFIX,duba.net
@@ -1022,6 +1057,8 @@ DOMAIN-SUFFIX,myanonamouse.net
 DOMAIN-SUFFIX,netstatic.net
 DOMAIN-SUFFIX,nextworkshop.net
 DOMAIN-SUFFIX,nicept.net
+DOMAIN-SUFFIX,b.c2r.ts.cdn.office.net
+DOMAIN-SUFFIX,f.c2r.ts.cdn.office.net
 DOMAIN-SUFFIX,oneplus.net
 DOMAIN-SUFFIX,oray.net
 DOMAIN-SUFFIX,oschina.net

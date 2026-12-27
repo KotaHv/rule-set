@@ -1,5 +1,5 @@
-# Total: 4737 rules
-# Last Updated: 2026-12-26T22:12:18.037441+00:00
+# Total: 4741 rules
+# Last Updated: 2026-12-27T13:45:50.637714+00:00
 no_resolve: true
 domain_set:
 - rules.ac
@@ -1042,6 +1042,7 @@ domain_set:
 - www.gstatic.com
 - assets.gumroad.com
 - public-files.gumroad.com
+- img.gurenla.com
 - image.gyutto.com
 - assets.habr.com
 - cache.hackedfreegames.com
@@ -1750,6 +1751,7 @@ domain_set:
 - cdn-eu.readspeaker.com
 - cdn-us.readspeaker.com
 - vte-eu.readspeaker.com
+- wwwfile.realtek.com
 - cached.rebuyengine.com
 - cdn.rebuyengine.com
 - cms.recordedfuture.com
@@ -3222,6 +3224,7 @@ domain_set:
 - openapi.vercel.sh
 - imgfile.shop
 - p.inari.site
+- cdn.jjdsn.site
 - nextra.site
 - res2.weblium.site
 - cdn.birdie.so
@@ -3551,6 +3554,7 @@ domain_suffix_set:
 - betterstackcdn.com
 - bftuvip.com
 - bfzypic.com
+- bgbstatic.com
 - bgstatic.com
 - biccam.com
 - bitgetimg.com
