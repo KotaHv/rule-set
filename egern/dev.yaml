@@ -1,5 +1,5 @@
-# Total: 695 rules
-# Last Updated: 2026-12-24T19:02:31.760575+00:00
+# Total: 676 rules
+# Last Updated: 2026-12-29T07:30:43.163887+00:00
 no_resolve: true
 domain_set:
 - gitlab-assets.oss-cn-hongkong.aliyuncs.com
@@ -50,26 +50,6 @@ domain_set:
 - vscode-sync.trafficmanager.net
 - vscode-sync-insiders.trafficmanager.net
 - copilotprodattachments.blob.core.windows.net
-- productionresultssa0.blob.core.windows.net
-- productionresultssa1.blob.core.windows.net
-- productionresultssa10.blob.core.windows.net
-- productionresultssa11.blob.core.windows.net
-- productionresultssa12.blob.core.windows.net
-- productionresultssa13.blob.core.windows.net
-- productionresultssa14.blob.core.windows.net
-- productionresultssa15.blob.core.windows.net
-- productionresultssa16.blob.core.windows.net
-- productionresultssa17.blob.core.windows.net
-- productionresultssa18.blob.core.windows.net
-- productionresultssa19.blob.core.windows.net
-- productionresultssa2.blob.core.windows.net
-- productionresultssa3.blob.core.windows.net
-- productionresultssa4.blob.core.windows.net
-- productionresultssa5.blob.core.windows.net
-- productionresultssa6.blob.core.windows.net
-- productionresultssa7.blob.core.windows.net
-- productionresultssa8.blob.core.windows.net
-- productionresultssa9.blob.core.windows.net
 - vscode.blob.core.windows.net
 - vscode.search.windows.net
 domain_suffix_set:
@@ -699,3 +679,4 @@ domain_suffix_set:
 - tilda.ws
 domain_regex_set:
 - .+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$
+- ^productionresultssa\d+\.blob\.core\.windows\.net$

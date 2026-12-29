@@ -1,5 +1,5 @@
-# Total: 868 rules
-# Last Updated: 2026-12-20T12:43:24.606069+00:00
+# Total: 869 rules
+# Last Updated: 2026-12-29T07:30:43.058765+00:00
 'payload':
 - 'cloudsync-prod.s3.amazonaws.com'
 - 'r5-pc.s3.amazonaws.com'
@@ -525,6 +525,7 @@
 - '+.starcraft2.com'
 - '+.starfox.com'
 - '+.stargazer-games.com'
+- '+.starrails.com'
 - '+.starwarsbattlefront.com'
 - '+.starwarsbattlefront2.com'
 - '+.starwarsfallenorder.com'
