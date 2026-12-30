@@ -1,5 +1,5 @@
-# Total: 676 rules
-# Last Updated: 2026-12-29T07:30:43.163887+00:00
+# Total: 677 rules
+# Last Updated: 2026-12-30T23:41:22.829463+00:00
 no_resolve: true
 domain_set:
 - gitlab-assets.oss-cn-hongkong.aliyuncs.com
@@ -319,6 +319,7 @@ domain_suffix_set:
 - go.dev
 - jetbrains.dev
 - nix.dev
+- protobuf.dev
 - pub.dev
 - sentry.dev
 - termux.dev

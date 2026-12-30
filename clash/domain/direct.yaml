@@ -1,5 +1,5 @@
-# Total: 1170 rules
-# Last Updated: 2026-12-27T13:46:42.249027+00:00
+# Total: 1174 rules
+# Last Updated: 2026-12-30T23:42:34.998428+00:00
 'payload':
 - 'captive.apple.com'
 - 'instant.arubanetworks.com'
@@ -8,6 +8,7 @@
 - 'router.asus.com'
 - 'challenges.cloudflare-cn.com'
 - 'hotspot.cslwifi.com'
+- 'api.deepseek.com'
 - 'i.dell.com'
 - 'ubisoftconnect.eo-edgefunctions7.com'
 - 'console.gl-inet.com'
@@ -483,6 +484,7 @@
 - '+.huawei.com'
 - '+.huaweimobilewifi.com'
 - '+.huaweistatic.com'
+- '+.huazhu.com'
 - '+.humblebundle.com'
 - '+.huoshan.com'
 - '+.huoshanstatic.com'
@@ -493,6 +495,7 @@
 - '+.huya.com'
 - '+.hwccpc.com'
 - '+.hwht.com'
+- '+.hworld.com'
 - '+.hwtrip.com'
 - '+.hwwt8.com'
 - '+.hycdn.com'
@@ -750,6 +753,7 @@
 - '+.seasungames.com'
 - '+.seasunwbl.com'
 - '+.segmentfault.com'
+- '+.servicewechat.com'
 - '+.sevencdn.com'
 - '+.shangri-la.com'
 - '+.shengqugames.com'

@@ -1,5 +1,5 @@
 # Total: 1941 rules
-# Last Updated: 2026-12-26T22:12:17.949960+00:00
+# Last Updated: 2026-12-30T23:41:22.608434+00:00
 no_resolve: true
 domain_set:
 - mirror.bg.host.ag
@@ -1286,7 +1286,6 @@ domain_set:
 - mirror.accum.se
 - ftp.lysator.liu.se
 - debian.lth.se
-- ftp.acc.umu.se
 - ossmirror.mycloud.services
 - mirror.aktkn.sg
 - mirror.djvg.sg
@@ -1925,6 +1924,7 @@ domain_suffix_set:
 - repo.jing.rocks
 - mirror.ftn.uns.ac.rs
 - s3-website.cloud.ru
+- ftp.acc.umu.se
 - fnbuilds.services
 - temp.sh
 - apache.si

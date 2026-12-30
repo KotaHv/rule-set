@@ -1,5 +1,5 @@
-# Total: 1183 rules
-# Last Updated: 2026-12-27T13:46:42.249027+00:00
+# Total: 1187 rules
+# Last Updated: 2026-12-30T23:42:34.998428+00:00
 no_resolve: true
 domain_set:
 - captive.apple.com
@@ -9,6 +9,7 @@ domain_set:
 - router.asus.com
 - challenges.cloudflare-cn.com
 - hotspot.cslwifi.com
+- api.deepseek.com
 - i.dell.com
 - ubisoftconnect.eo-edgefunctions7.com
 - console.gl-inet.com
@@ -485,6 +486,7 @@ domain_suffix_set:
 - huawei.com
 - huaweimobilewifi.com
 - huaweistatic.com
+- huazhu.com
 - humblebundle.com
 - huoshan.com
 - huoshanstatic.com
@@ -495,6 +497,7 @@ domain_suffix_set:
 - huya.com
 - hwccpc.com
 - hwht.com
+- hworld.com
 - hwtrip.com
 - hwwt8.com
 - hycdn.com
@@ -752,6 +755,7 @@ domain_suffix_set:
 - seasungames.com
 - seasunwbl.com
 - segmentfault.com
+- servicewechat.com
 - sevencdn.com
 - shangri-la.com
 - shengqugames.com

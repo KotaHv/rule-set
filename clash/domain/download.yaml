@@ -1,5 +1,5 @@
 # Total: 1931 rules
-# Last Updated: 2026-12-26T22:12:17.949960+00:00
+# Last Updated: 2026-12-30T23:41:22.608434+00:00
 'payload':
 - 'mirror.bg.host.ag'
 - 'mirror.host.ag'
@@ -1285,7 +1285,6 @@
 - 'mirror.accum.se'
 - 'ftp.lysator.liu.se'
 - 'debian.lth.se'
-- 'ftp.acc.umu.se'
 - 'ossmirror.mycloud.services'
 - 'mirror.aktkn.sg'
 - 'mirror.djvg.sg'
@@ -1923,6 +1922,7 @@
 - '+.repo.jing.rocks'
 - '+.mirror.ftn.uns.ac.rs'
 - '+.s3-website.cloud.ru'
+- '+.ftp.acc.umu.se'
 - '+.fnbuilds.services'
 - '+.temp.sh'
 - '+.apache.si'

@@ -1,5 +1,5 @@
-# Total: 676 rules
-# Last Updated: 2026-12-29T07:30:43.163887+00:00
+# Total: 677 rules
+# Last Updated: 2026-12-30T23:41:22.829463+00:00
 DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
 DOMAIN,docker-pinata-support.s3.amazonaws.com
 DOMAIN,github-cloud.s3.amazonaws.com
@@ -316,6 +316,7 @@ DOMAIN-SUFFIX,githubpreview.dev
 DOMAIN-SUFFIX,go.dev
 DOMAIN-SUFFIX,jetbrains.dev
 DOMAIN-SUFFIX,nix.dev
+DOMAIN-SUFFIX,protobuf.dev
 DOMAIN-SUFFIX,pub.dev
 DOMAIN-SUFFIX,sentry.dev
 DOMAIN-SUFFIX,termux.dev

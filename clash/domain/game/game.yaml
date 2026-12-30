@@ -1,5 +1,5 @@
-# Total: 869 rules
-# Last Updated: 2026-12-29T07:30:43.058765+00:00
+# Total: 870 rules
+# Last Updated: 2026-12-30T23:41:22.510334+00:00
 'payload':
 - 'cloudsync-prod.s3.amazonaws.com'
 - 'r5-pc.s3.amazonaws.com'
@@ -164,6 +164,7 @@
 - '+.blizzardgearstore.com'
 - '+.blox.com'
 - '+.blz-contentstack.com'
+- '+.blzstatic.com'
 - '+.boombeach.com'
 - '+.bowsersinsidestory.com'
 - '+.brawlstars.com'

@@ -1,5 +1,5 @@
-# Total: 674 rules
-# Last Updated: 2026-12-29T07:30:43.163887+00:00
+# Total: 675 rules
+# Last Updated: 2026-12-30T23:41:22.829463+00:00
 'payload':
 - 'gitlab-assets.oss-cn-hongkong.aliyuncs.com'
 - 'docker-pinata-support.s3.amazonaws.com'
@@ -317,6 +317,7 @@
 - '+.go.dev'
 - '+.jetbrains.dev'
 - '+.nix.dev'
+- '+.protobuf.dev'
 - '+.pub.dev'
 - '+.sentry.dev'
 - '+.termux.dev'

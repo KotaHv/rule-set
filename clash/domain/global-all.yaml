@@ -1,5 +1,5 @@
-# Total: 6307 rules
-# Last Updated: 2026-12-29T07:31:41.484347+00:00
+# Total: 6309 rules
+# Last Updated: 2026-12-30T23:42:35.131068+00:00
 'payload':
 - 'mirror.bg.host.ag'
 - 'mirror.host.ag'
@@ -1625,6 +1625,7 @@
 - 'download.sysinternals.com'
 - 'cdn.system1.com'
 - 'events.tableplus.com'
+- 'watch.tableplus.com'
 - 'c.tadst.com'
 - 'cdn-static.talent.com'
 - 'gravatar.tapglb.com'
@@ -3344,6 +3345,7 @@
 - '+.bloomberg.com'
 - '+.blox.com'
 - '+.blz-contentstack.com'
+- '+.blzstatic.com'
 - '+.bnbstatic.com'
 - '+.storage.boilerplate.com'
 - '+.boombeach.com'
